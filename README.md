@@ -88,9 +88,6 @@ I turn business needs into **robust, measurable, scalable** solutions.
 ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![REST](https://img.shields.io/badge/-REST-005571?style=flat-square)
-
-<h4>.NET</h4>
-
 ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square)
 ![.NET](https://img.shields.io/badge/-.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/-ASP.NET_Core_Minimal_APIs-512BD4?style=flat-square&logo=dotnet&logoColor=white)
