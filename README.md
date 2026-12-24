@@ -49,14 +49,20 @@ I turn business needs into **robust, measurable, scalable** solutions.
 
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=next.js)
-![TanStack](https://img.shields.io/badge/-TanStack-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![TanStack Start](https://img.shields.io/badge/-TanStack_Start-FF4154?style=flat-square&logo=tanstack&logoColor=white)
+![TanStack Router](https://img.shields.io/badge/-TanStack_Router-FF4154?style=flat-square&logo=tanstack&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Radix](https://img.shields.io/badge/-Radix-161618?style=flat-square&logo=radixui&logoColor=white)
 ![shadcn](https://img.shields.io/badge/-shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white)
+![Design Systems](https://img.shields.io/badge/-Design_Systems-A78BFA?style=flat-square)
+![CVA](https://img.shields.io/badge/-CVA-3E3E3E?style=flat-square)
+![Lucide](https://img.shields.io/badge/-Lucide-F56565?style=flat-square&logo=lucide&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Motion](https://img.shields.io/badge/-Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Lottie](https://img.shields.io/badge/-Lottie-00DDB3?style=flat-square&logo=lottiefiles&logoColor=white)
+![Hey API](https://img.shields.io/badge/-Hey_API-3E3E3E?style=flat-square)
 
 <h4>Mobile</h4>
 
@@ -75,7 +81,14 @@ I turn business needs into **robust, measurable, scalable** solutions.
 <h4>AI & Agents</h4>
 
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-7C3AED?style=flat-square)
+![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
+![Anthropic SDK](https://img.shields.io/badge/-Anthropic_SDK-191919?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/-OpenAI_Codex-412991?style=flat-square)
+![MCP](https://img.shields.io/badge/-MCP_Servers-7C3AED?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Tool Use](https://img.shields.io/badge/-Tool_Use-7C3AED?style=flat-square)
+![Prompt Caching](https://img.shields.io/badge/-Prompt_Caching-7C3AED?style=flat-square)
+![Streaming](https://img.shields.io/badge/-Streaming_SSE-7C3AED?style=flat-square)
+![LLM Evals](https://img.shields.io/badge/-LLM_Evals-7C3AED?style=flat-square)
 
 </td>
 <td valign="top" width="50%">
