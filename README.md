@@ -2,7 +2,7 @@
 
 <!-- TYPING SVG HEADER -->
 <a href="https://mathlab.cc">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Matheus+Ara%C3%BAjo;Software+Engineer+%E2%80%94+React+%E2%80%A2+TypeScript+%E2%80%A2+Next.js;Building+digital+products+with+performance+%26+scale" alt="Typing header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Matheus+Ara%C3%BAjo;Full-Stack+Engineer+%E2%80%94+React+%E2%80%A2+TypeScript+%E2%80%A2+.NET;Building+digital+products+with+performance+%26+scale" alt="Typing header" />
 </a>
 
 <br />
@@ -17,7 +17,7 @@
 
 <pre>
 $ whoami
-> matheus araújo · software engineer
+> matheus araújo · full-stack engineer
 
 $ cat ~/.stack
 > react · typescript · next.js · node · graphql · c# · .net
@@ -30,10 +30,10 @@ $ cat ~/.learning
 
 ### 🧠 About
 
-Software Engineer shipping digital products — from intuitive interfaces to high-performance systems.
+Full-Stack Engineer shipping digital products — from intuitive interfaces to high-performance systems.
 I turn business needs into **robust, measurable, scalable** solutions.
 
-- ⚡ Focus: **React · Next.js · TypeScript · Design Systems · Web Performance**
+- ⚡ Focus: **React · Next.js · TypeScript · C# · .NET · Design Systems · Web Performance**
 - 🧪 Open-source: viewport tooling, AI dev tools, full-stack starters
 - 🌐 Portfolio → **[mathlab.cc](https://mathlab.cc)**
 
