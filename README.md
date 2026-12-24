@@ -20,7 +20,7 @@ $ whoami
 > matheus araújo · software engineer
 
 $ cat ~/.stack
-> react · typescript · next.js · node · graphql
+> react · typescript · next.js · node · graphql · c# · .net
 
 $ cat ~/.learning
 > micro frontend · automated testing · mobile · ux/ui design
@@ -55,6 +55,8 @@ I turn business needs into **robust, measurable, scalable** solutions.
 ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Radix](https://img.shields.io/badge/-Radix-161618?style=flat-square&logo=radixui&logoColor=white)
 ![shadcn](https://img.shields.io/badge/-shadcn%2Fui-000?style=flat-square&logo=shadcnui&logoColor=white)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Motion](https://img.shields.io/badge/-Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 <h4>Mobile</h4>
 
@@ -87,6 +89,16 @@ I turn business needs into **robust, measurable, scalable** solutions.
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![REST](https://img.shields.io/badge/-REST-005571?style=flat-square)
 
+<h4>.NET</h4>
+
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square)
+![.NET](https://img.shields.io/badge/-.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/-ASP.NET_Core_Minimal_APIs-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/-Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![NuGet](https://img.shields.io/badge/-NuGet-004880?style=flat-square&logo=nuget&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/-OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Scalar](https://img.shields.io/badge/-Scalar-1A1A1A?style=flat-square&logo=scalar&logoColor=white)
+
 <h4>Testing</h4>
 
 ![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
@@ -94,12 +106,17 @@ I turn business needs into **robust, measurable, scalable** solutions.
 ![Testing Library](https://img.shields.io/badge/-Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
 ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![MSTest](https://img.shields.io/badge/-MSTest-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/-Testcontainers-291A3F?style=flat-square)
 
 <h4>Monorepo & DevOps</h4>
 
 ![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
 ![pnpm](https://img.shields.io/badge/-pnpm_workspaces-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![Nx](https://img.shields.io/badge/-Nx-143055?style=flat-square&logo=nx&logoColor=white)
+![Biome](https://img.shields.io/badge/-Biome-60A5FA?style=flat-square&logo=biome&logoColor=white)
+![Husky](https://img.shields.io/badge/-Husky-42B983?style=flat-square)
+![Commitlint](https://img.shields.io/badge/-Commitlint-000?style=flat-square&logo=commitlint&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
